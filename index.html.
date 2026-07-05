@@ -1,0 +1,17 @@
+simonsxpress/
+│── index.html
+│── about.html
+│── services.html
+│── rates.html
+│── tracking.html
+│── login.html
+│── contact.html
+│── css/
+│     └── style.css
+│── js/
+│     └── script.js
+│── images/
+│     ├── logo.png
+│     ├── hero.jpg
+│     └── ...
+│── README.md
